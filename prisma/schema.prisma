@@ -1,0 +1,7 @@
+// This project uses Mongoose, not Prisma.
+// Prisma schema file kept for reference only.
+datasource db {
+  provider = "mongodb"
+  url      = env("DATABASE_URL")
+}
+
